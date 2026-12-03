@@ -151,7 +151,7 @@ Si la touche est la même que pour les options de boot du bios, re-appuyer aprè
 [ref](https://doc.ubuntu-fr.org/kernel#modifier_les_parametres_du_noyau_pour_un_systeme_installe_sur_disque)
 
 - temporairement: Sélectionner le kernel voulu dans la liste du menu grub, puis appuyer sur e pour éditer les paramètres de lancement.
-- définitivement: éditer `/etc/default/grub` puis 
+- définitivement: éditer `GRUB_CMDLINE_LINUX_DEFAULT` dans `/etc/default/grub` puis 
 
 ```
 sudo update-grub
